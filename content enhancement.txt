@@ -1,0 +1,8 @@
+Skills Section:
+- Replace generic icons with specific tech logos (React, Laravel, etc.)
+- Add percentages: "PHP 90% | JavaScript 85% | MySQL 80%"
+
+Projects:
+- Add GitHub links or live demos
+- Include tech stack badges
+- Add 1-2 sentence descriptions
